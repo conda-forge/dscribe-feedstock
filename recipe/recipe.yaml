@@ -40,7 +40,7 @@ requirements:
     - ase
     - scikit-learn
     - joblib
-    - sparse
+    - sparse >=0.15
 
 tests:
   - python:
